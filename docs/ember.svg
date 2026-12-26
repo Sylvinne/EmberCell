@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="EmberCell">
+<path fill="#ef6355" d="M9 84Q0 61 29 34L21 51Q30 18 75 6L60 24Q83 12 99 22L84 29Q109 35 115 68L103 57Q114 102 65 114L74 102Q48 119 23 99L40 101Q22 93 18 70Z"/>
+<path fill="#321b2a" d="M28 70Q32 41 75 28L62 44Q92 31 99 67L90 61Q96 88 64 100Q33 100 28 70Z"/>
+<path fill="none" stroke="#fff0d7" stroke-width="7" stroke-linejoin="miter" d="M12 65L43 49 55 68 81 54 91 67 110 57M31 80L55 68 66 84"/>
+<g stroke="#321b2a" stroke-width="3" fill="#fff0d7"><circle cx="43" cy="49" r="8"/><circle cx="81" cy="54" r="7"/><circle cx="66" cy="84" r="6"/></g>
+<path fill="#ef6355" stroke="#fff0d7" stroke-width="3" d="M55 57L66 68 55 79 44 68Z"/></svg>

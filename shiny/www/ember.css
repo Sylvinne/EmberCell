@@ -1,0 +1,29 @@
+body{background:#f8f3ed;color:#341e2c;font:14px/1.6 "Segoe UI","Microsoft YaHei",sans-serif}
+.container-fluid{max-width:1640px;padding:0 3% 48px}
+header{background:#301b29;color:#fff0dc;margin:0 -3.2% 24px;padding:20px 3.2%;display:flex;align-items:center;gap:16px;border-bottom:4px solid #ef6355}
+header img{width:76px}header strong{display:block;font:800 31px/1.1 "Segoe UI",sans-serif;letter-spacing:-1px}header strong span{color:#ff7869}
+header small{font-size:13px;color:#ecd8ce;letter-spacing:1px}
+.cohorts{margin-left:auto;display:flex;gap:22px;font-size:13px;flex-wrap:wrap}
+.cohorts b{display:block;font:700 15px/1.7 Consolas,monospace}
+.cohorts div{border-left:3px solid;padding-left:10px}
+.well,.tab-content{background:#fffcf9;border:1px solid #e8dcd6;border-radius:16px;box-shadow:0 5px 20px #44203706;padding:22px}
+.well h4{margin-top:0;font-weight:700;font-size:18px}
+#info{font-size:18px;font-weight:650;margin:2px 0 15px}
+.hint,#saved{color:#705861;font-size:13px;overflow-wrap:anywhere;margin:10px 0}
+.nav-tabs{border:none;display:flex;overflow-x:auto;white-space:nowrap;gap:4px;margin-bottom:12px}
+.nav-tabs>li>a,.nav-tabs>li>a:hover{color:#462739;font-weight:600;border:0;border-radius:9px;padding:10px 13px}
+.nav-tabs>li.active>a,.nav-tabs>li.active>a:focus,.nav-tabs>li.active>a:hover{color:#fff2dd;background:#391e30;border:none}
+.btn,.form-control,.selectize-input{border-radius:8px;border-color:#dfcfc8}
+.btn{width:100%;padding:10px;font-weight:600;white-space:normal;color:#422538}
+#go,#go:focus{background:#b53331;border:0;color:white;margin-bottom:10px}
+#go:hover{background:#8e242d}
+input{accent-color:#bd423c}
+.selectize-dropdown .active{background:#ffe4d8}
+.method{margin:0 0 14px;background:#fff1e3;padding:12px 16px;border-left:3px solid #e4594f;border-radius:0 10px 10px 0;font-size:13px}
+.method summary{cursor:pointer;font-weight:700;color:#722f38}
+.method p{margin:6px 0 0}
+#view{font-weight:600}
+.sigkey{color:#613844;font:600 13px/1.9 Consolas,monospace;margin:9px 0}
+.tab-content{overflow:auto}
+@media(max-width:900px){header{flex-wrap:wrap}.cohorts{margin:0;gap:12px}.well,.tab-content{padding:12px}.row>div{width:100%}.shiny-plot-output{min-width:660px}}
+.nav-tabs{flex-wrap:wrap;overflow:visible}.nav-tabs>li>a{padding:9px 11px}
