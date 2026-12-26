@@ -1,16 +1,16 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>EmberCell · 多器官表达图谱</title><link rel="icon" href="ember.svg"><link rel="stylesheet" href="style.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EmberCell · 多器官表达图谱</title><link rel="icon" href="ember.svg"><link rel="stylesheet" href="style.css?v=2"></head>
 <body><header><div class="wrap"><img src="ember.svg" width="72" alt=""><div><strong>Ember<span>Cell</span></strong><div>多器官表达图谱　/　小鼠</div></div><a href="https://github.com/Sylvinne/EmberCell">GitHub ↗</a></div></header>
 <main class="wrap"><aside><form id="search">
 <label for="gene">基因符号</label><input id="gene" list="suggest" value="Lars2" autocomplete="off" required><datalist id="suggest"></datalist>
 <div id="examples"></div><button id="submit">查询表达</button><p role="status" id="hint">载入基因索引…</p></form>
-<h3>组织与细胞类型</h3><p>勾选文件，按需选取细胞类型。各行可独立设置。</p><section id="controls"></section>
-<button id="save" disabled>导出当前汇总 CSV</button></aside>
+<h3>组织与细胞类型</h3><p>展开每份文件，可多选细胞类型。每种类型独立成行。</p><section id="controls"></section>
+<button id="save" disabled>导出当前汇总 CSV</button><details class="private"><summary>本地精细模式</summary><p>选择本机 cache 文件夹内同编号的 .ec、.i、.x 三个文件，可一次选择多套。只在浏览器中读取，不上传。仍需联网获取公开统计。</p><label>本地索引<input type="file" id="local" multiple accept=".ec,.i,.x"></label><p id="localStatus" role="status"></p><label>可选 · 已核实的小鼠配对表<input type="file" id="pairs" accept=".csv"></label><p>需两列 sample,mouse。仅用于 08 和 10，不能仅按编号推定配对。</p><p id="pairStatus"></p><button id="unload">断开本地文件</button><p><a href="https://github.com/Sylvinne/EmberCell#浏览器本地精细模式">索引生成方法</a></p></details></aside>
 <article><div class="kicker">OMIX016384　 /　 6 个数据集　 /　 265,066 个细胞与细胞核</div>
 <h1 id="title">表达概览</h1><div class="legend"><b>Y-NCD</b> 年轻普通饮食　<b>Y-HFD</b> 年轻高脂饮食　<b>O-NCD</b> 老年普通饮食</div>
 <nav id="nav"></nav><div id="chart" aria-live="polite"></div><div id="method"></div>
 </article></main>
 <footer class="wrap"><div><b>仅供学术研究 · 非官方二次分析</b>　Ma 等，<a href="https://doi.org/10.1038/s43587-026-01285-x">Nature Aging (2026)</a>　·　<a href="https://ngdc.cncb.ac.cn/omix/release/OMIX016384">NGDC OMIX016384</a>　·　<a href="https://github.com/Sylvinne/EmberCell/blob/main/NOTICE.md">权利与引用</a></div>
-<p>公开版展示分组汇总。精确逐细胞图、样本明细及配对分析请使用 <a href="https://github.com/Sylvinne/EmberCell/tree/main/shiny">本地 R Shiny 版</a>。查询在浏览器中计算，页面按需从 GitHub Pages 获取基因数据块。</p></footer>
-<script src="app.js" defer></script></body></html>
+<p>公开版展示分组汇总。样本明细及完整分析请使用 <a href="https://github.com/Sylvinne/EmberCell/tree/main/shiny">本地 R Shiny 版</a>。查询在浏览器中计算，页面按需从 GitHub Pages 获取基因数据块。</p></footer>
+<script src="detail.js?v=2" defer></script><script src="atlas.js?v=2" defer></script><script src="app.js?v=2" defer></script></body></html>

@@ -22,3 +22,5 @@
 *.key
 *.zip
 __pycache__/
+*.ec
+!docs/data/pairs/*.bin
